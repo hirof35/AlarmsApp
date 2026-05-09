@@ -70,3 +70,5 @@ Never miss a second with Python.
 [ ] 曜日指定アラーム機能の追加。
 
 [ ] 複数の音源から選択できる設定画面。
+
+![Uploading スクリーンショット 2026-05-09 194720.png…]()
